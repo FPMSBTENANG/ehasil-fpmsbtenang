@@ -15,7 +15,7 @@
 // 1. API ENDPOINT
 // ============================================================================
 
-const API_URL = "https://script.google.com/macros/s/AKfycbxFChlGt4Du0Y8zYY6C4HCSc9nXyOYXtozxQVlG8636dndzxoh-gNBbLGrymDsLV-dUAQ/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbyx0TswZhj0sFSaBfXQn7BxDQZ-cxmGz9W7KSQg2CY2spCAm7XLn_314_bp3VQAH3Nj0Q/exec";
 
 
 // ============================================================================
